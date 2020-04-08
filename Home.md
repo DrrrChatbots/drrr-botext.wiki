@@ -1,6 +1,6 @@
 Welcome to the drrr-botext wiki!
 
-You can found some usage and example here.
+You can find some usages and examples here.
 
 Different versions of manual:
 
