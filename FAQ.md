@@ -1,4 +1,5 @@
-> The Event function is a bit confusing to use due to lack of examples. I can't figure it out. 
+> The Event function is a bit confusing to use due to lack of examples.
+> I can't figure it out. 
 
 example: 
 ```
