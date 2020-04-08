@@ -1,6 +1,6 @@
 Welcome to the drrr-botext wiki!
 
-You can find some usage details that not cover in manual and examples here.
+You can find some usage details which isn't covered in manual and examples here.
 
 Different versions of manual:
 
